@@ -1,7 +1,22 @@
 Welcome to the NeST-for-Linux wiki! Here we maintain our weekly progress.
 
-## Week 0
+### Week 0 (Sep 1 - Sep 7)
+- Made this repo.
+- Read the materials provided in the assignments list thoroughly.
+
+### Week 1 (Sep 8 - Sep 14)
+- Met project mentor and discussed about the concepts involved in the project.
+- Project mentor assigned tasks for the following weeks.
+
+### Week 2 (Sep 15 - Sep 21)
+- No work done due to mid-sems.
+
+### Week 3 (Sep 22 - Sep 28)
 - Learnt how to change TCP congestion algorithm in Linux.
 - Explored tools to obtain network statistics of a socket (ss and iproute2).
 - Wrote a python script which plots congestion window (and rtt) vs time for a single network flow.
-- Read up about network namespaces.
+- Read up about network namespaces.d in the assignments list thoroughly.
+
+### Week 4 (Sep 29 - Oct 5)
+- Created a single flow between two network namespaces and measured the rtt and cwnd against time.
+- Obtained tcp-metrics (cwnd and rtt) using ftrace.
