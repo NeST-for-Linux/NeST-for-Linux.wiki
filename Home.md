@@ -20,3 +20,7 @@ Welcome to the NeST-for-Linux wiki! Here we maintain our weekly progress.
 ### Week 4 (Sep 29 - Oct 5)
 - Created a single flow between two network namespaces and measured the rtt and cwnd against time.
 - Obtained tcp-metrics (cwnd and rtt) using ftrace.
+
+### Week 5 (Oct 6 - Oct 12)
+- Added routing with namespaces
+- Used iperf and flent alongside namespaces
