@@ -24,3 +24,6 @@ Welcome to the NeST-for-Linux wiki! Here we maintain our weekly progress.
 ### Week 5 (Oct 6 - Oct 12)
 - Added routing with namespaces
 - Used iperf and flent alongside namespaces
+
+### Week 6 (Oct 13 - Oct 19)
+- Made a basic topology creation library
