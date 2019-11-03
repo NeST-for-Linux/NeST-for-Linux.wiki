@@ -27,3 +27,6 @@ Welcome to the NeST-for-Linux wiki! Here we maintain our weekly progress.
 
 ### Week 6 (Oct 13 - Oct 19)
 - Made a basic topology creation library
+
+### Week 7 (Oct 20 - Oct 26)
+- No work done due to DBMS project submission
