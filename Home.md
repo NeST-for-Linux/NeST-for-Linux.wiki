@@ -30,3 +30,12 @@ Welcome to the NeST-for-Linux wiki! Here we maintain our weekly progress.
 
 ### Week 7 (Oct 20 - Oct 26)
 - No work done due to DBMS project submission
+
+### Week 8 (Oct 27 - Nov 2)
+- Went through the source code of flent and mininet
+- Learned the basics of traffic control
+
+### Week 9 (Nov 3 - Nov 9)
+- Added more functionality to ns_helper.py
+- Tested all the API functions
+- Integrated ns_helper with flent
